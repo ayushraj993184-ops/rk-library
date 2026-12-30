@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RK Library | Self-Study Library & Reading Room</title>
+    <meta
+      name="description"
+      content="RK Library is a quiet, distraction-free self-study library and reading room featuring live seat tracking, individual cubicles, AC, high-speed Wi-Fi, RO water, and transparent monthly plans starting at ₹250."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2347'/%3E%3Cpath d='M6 8.5C6 7.67 6.67 7 7.5 7H13a3 3 0 0 1 3 3v15a2.5 2.5 0 0 0-2.5-2.5H7.5A1.5 1.5 0 0 1 6 21V8.5Z' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M26 8.5C26 7.67 25.33 7 24.5 7H19a3 3 0 0 0-3 3v15a2.5 2.5 0 0 1 2.5-2.5h6A1.5 1.5 0 0 0 26 21V8.5Z' fill='none' stroke='%23fbbf24' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+
+    <!-- Apply saved theme before paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("rk_library_theme_v1");
+          if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts: Academic Serif + Crisp UI Sans + Tabular Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN with Academic Navy Theme -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              navy: {
+                50: "#eff4fb",
+                100: "#dce7f6",
+                200: "#bfd4ef",
+                300: "#93b8e4",
+                400: "#6093d5",
+                500: "#3b72c4",
+                600: "#2856a3",
+                700: "#1e4280",
+                800: "#163060",
+                900: "#0f2347",
+                950: "#091731"
+              }
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+    <!-- Custom Styles & Print Rules -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased selection:bg-blue-700 selection:text-white min-h-screen">
+    <div id="app" class="min-h-screen">
+      <!-- Loading shell until ES module store initializes -->
+      <div class="min-h-screen flex flex-col items-center justify-center gap-3 text-slate-500 dark:text-slate-400">
+        <div class="w-9 h-9 rounded-full border-3 border-slate-200 dark:border-slate-700 border-t-blue-700 animate-spin" style="border-width:3px;"></div>
+        <p class="text-sm font-medium">Loading RK Library...</p>
+      </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
