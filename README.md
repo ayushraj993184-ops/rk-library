@@ -54,10 +54,21 @@ Out of the box, the app runs in **LocalStorage Demo Mode** with cross-tab live s
 
 > **Security Note:** When moving to production with Firebase, also split member auth accounts to Firebase Auth and configure Firestore rules for student self-reads so private contact data isn't stored in the public `site/libraryData` document.
 
+## Local Commands (Zero Dependencies)
+
+No `npm install` packages are required — everything uses built-in Node.js 18+ APIs:
+
+```bash
+npm run dev      # Start local dev server on http://127.0.0.1:4173
+npm run build    # Syntax-check all JS modules and copy verified static bundle to dist/
+npm test         # Run automated unit & asset tests (node --test)
+npm run preview  # Serve the built dist/ folder locally
+```
+
 ## Free Deployment
 
 - **GitHub Pages**: Push to `main`, open **Settings → Pages**, and deploy from the `main` branch `/ (root)`.
-- **Netlify / Vercel**: Import this repository with no build command and publish directory `.`.
+- **Netlify / Vercel**: Import this repository with no build command (publish `.`) **or** build command `npm run build` (publish `dist`).
 - **Firebase Hosting**: Run `firebase deploy` using the included [`firebase.json`](./firebase.json).
 
 ## File Structure

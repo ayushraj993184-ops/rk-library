@@ -1,0 +1,17 @@
+{
+  "name": "rk-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RK Library — Mobile-first self-study library and reading room web app with live seat availability tracker, student portal, and admin CMS with direct image uploads.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
